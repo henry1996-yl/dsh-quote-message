@@ -1,0 +1,32 @@
+{
+  "format": 1,
+  "title": { "en": "DSH Quote Message", "zh": "DSH 会话消息引用插件" },
+  "plugins": [
+    {
+      "name": "dsh-quote-message",
+      "title": { "en": "One-Click Message Quote", "zh": "一键引用消息" },
+      "description": {
+        "en": "Adds a one-click quote button to user and assistant messages, inserting the full message text into the composer as a quoted block.",
+        "zh": "为每条用户和助手消息添加一键引用按钮，将整条消息正文以引用块插入输入框。"
+      },
+      "icon": "icons/dsh-quote-message.svg",
+      "author": "henry1996-yl",
+      "homepage": "https://github.com/henry1996-yl/dsh-quote-message",
+      "repository": {
+        "url": "https://github.com/henry1996-yl/dsh-quote-message"
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1798179000,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/henry1996-yl/dsh-quote-message.git",
+            "commit": "PLACEHOLDER"
+          },
+          "engines": { "dsh": "^0.3.0-rc.4" }
+        }
+      ]
+    }
+  ]
+}
