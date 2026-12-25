@@ -1,0 +1,45 @@
+{
+  "name": "dsh-quote-message",
+  "version": "1.0.0",
+  "description": "为会话中每条用户/助手消息添加一键引用按钮，把整条消息正文以引用块插入输入框。",
+  "license": "MIT",
+  "type": "module",
+  "main": "index.js",
+  "author": "henry1996-yl",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/henry1996-yl/dsh-quote-message.git"
+  },
+  "homepage": "https://github.com/henry1996-yl/dsh-quote-message#readme",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg"
+  ],
+  "engines": {
+    "node": ">=22",
+    "dsh": "^0.3.0-rc.4"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-slots",
+        "@deepseek-ai/dsh-client-ui-primitives"
+      ]
+    }
+  }
+}
