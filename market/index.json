@@ -22,7 +22,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/henry1996-yl/dsh-quote-message.git",
-            "commit": "PLACEHOLDER"
+            "commit": "d43231f1d16bc1be2d01d305040a541697a60228"
           },
           "engines": { "dsh": "^0.3.0-rc.4" }
         }
