@@ -1,6 +1,6 @@
 {
   "name": "dsh-quote-message",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "为会话中每条用户/助手消息添加一键引用按钮，把整条消息正文以引用块插入输入框。",
   "license": "MIT",
   "type": "module",
@@ -27,7 +27,7 @@
   ],
   "engines": {
     "node": ">=22",
-    "dsh": "^0.3.0-rc.4"
+    "dsh": ">=0.3.0-rc.4"
   },
   "dsh": {
     "bundle": {
